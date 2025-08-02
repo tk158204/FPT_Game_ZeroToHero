@@ -1,0 +1,25 @@
+# FPT Journey: From Zero to Hero
+# Unity Project Settings
+
+## Project Information
+- Project Name: FPT Journey
+- Version: 1.0.0
+- Unity Version: 2022.3 LTS
+- Target Platform: PC, Mobile
+
+## Build Settings
+- Platform: PC, Android, iOS
+- Graphics API: DirectX 11, OpenGL
+- Scripting Backend: IL2CPP
+
+## Quality Settings
+- Anti Aliasing: 4x MSAA
+- Texture Quality: Full Res
+- Anisotropic Textures: Per Texture
+- Soft Particles: Enabled
+
+## Audio Settings
+- Sample Rate: 44100 Hz
+- DSP Buffer Size: Best Performance
+- Virtual Voices: 32
+- Real Voices: 24 
